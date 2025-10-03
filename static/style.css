@@ -1,0 +1,134 @@
+/* พื้นฐาน */
+body {
+    font-family: "Kanit", sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+header {
+    background-color: #2874a6;
+    padding: 10px 0;
+    color: white;
+}
+
+.navbar {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.navbar .logo a {
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Dropdown */
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    background-color: #2874a6;
+    color: white;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.dropbtn:hover {
+    background-color: #1f4f7f;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 220px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 5px;
+}
+
+.dropdown-content a {
+    color: #333;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Main Container */
+main .container {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Typography */
+h1 { text-align: center; color: #1f618d; }
+h2 { color: #2874a6; margin-top: 20px; }
+h3 { color: #2e86c1; margin-top: 15px; }
+ul, ol { margin-left: 20px; }
+strong { color: #d35400; }
+
+/* Buttons */
+.nav-buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+.nav-buttons .btn {
+    display: inline-block;
+    padding: 8px 16px;
+    margin: 5px;
+    background-color: #2874a6;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.nav-buttons .btn:hover {
+    background-color: #1f4f7f;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #2874a6;
+    color: #fff;
+    margin-top: 30px;
+}
+
+/* Quiz result */
+.result {
+    font-size: 18px;
+    margin-top: 15px;
+    color: #d35400;
+}

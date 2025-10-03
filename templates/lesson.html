@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}บทเรียน {{ lesson_number }}{% endblock %}
+
+{% block content %}
+    {% include lesson_file %}
+
+    <div class="nav-buttons">
+        {% if lesson_number > 1 %}
+        <a href="{{ url_for('lesson', num=lesson_number-1) }}" class="btn">Previous</a>
+        {% endif %}
+        {% if lesson_number < total %}
+        <a href="{{ url_for('lesson', num=lesson_number+1) }}" class="btn">Next</a>
+        {% endif %}
+        <a href="{{ url_for('quiz', num=lesson_number) }}" class="btn">ทำ Quiz หลังบทเรียน</a>
+    </div>
+{% endblock %}

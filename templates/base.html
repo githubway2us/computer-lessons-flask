@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Computer Lessons{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="dropdown">
+            <button class="dropbtn">บทเรียน</button>
+            <div class="dropdown-content">
+                <a href="{{ url_for('lesson', num=1) }}">บทเรียน 1: พื้นฐานคอมพิวเตอร์</a>
+                <a href="{{ url_for('lesson', num=2) }}">บทเรียน 2: ไฟล์และข้อมูล</a>
+                <a href="{{ url_for('lesson', num=3) }}">บทเรียน 3: อินเทอร์เน็ตปลอดภัย</a>
+                <a href="{{ url_for('lesson', num=4) }}">บทเรียน 4: โปรแกรม Word</a>
+                <a href="{{ url_for('lesson', num=5) }}">บทเรียน 5: จัดการไฟล์ขั้นสูง</a>
+                <a href="{{ url_for('lesson', num=6) }}">บทเรียน 6: ค้นหาข้อมูลออนไลน์</a>
+                <a href="{{ url_for('lesson', num=7) }}">บทเรียน 7: อีเมลและสื่อสารออนไลน์</a>
+                <a href="{{ url_for('lesson', num=8) }}">บทเรียน 8: โปรแกรมสเปรดชีต</a>
+                <a href="{{ url_for('lesson', num=9) }}">บทเรียน 9: โปรแกรมนำเสนอ</a>
+                <a href="{{ url_for('lesson', num=10) }}">บทเรียน 10: สำรองข้อมูลและความปลอดภัย</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn">Quiz</button>
+            <div class="dropdown-content">
+                <a href="{{ url_for('quiz', num=1) }}">Quiz 1</a>
+                <a href="{{ url_for('quiz', num=2) }}">Quiz 2</a>
+                <a href="{{ url_for('quiz', num=3) }}">Quiz 3</a>
+                <a href="{{ url_for('quiz', num=4) }}">Quiz 4</a>
+                <a href="{{ url_for('quiz', num=5) }}">Quiz 5</a>
+                <a href="{{ url_for('quiz', num=6) }}">Quiz 6</a>
+                <a href="{{ url_for('quiz', num=7) }}">Quiz 7</a>
+                <a href="{{ url_for('quiz', num=8) }}">Quiz 8</a>
+                <a href="{{ url_for('quiz', num=9) }}">Quiz 9</a>
+                <a href="{{ url_for('quiz', num=10) }}">Quiz 10</a>
+            </div>
+        </div>
+
+    </header>
+
+    <main>
+        <div class="container">
+            {% block content %}{% endblock %}
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Computer Lessons - สำหรับเด็กและผู้เริ่มต้น by PUK #คัมภีร์สายกระบี่คริปโต</p>
+    </footer>
+</body>
+</html>
